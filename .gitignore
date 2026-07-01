@@ -1,0 +1,127 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
+ENV/
+.venv/
+.cursor
+.codex
+.claude
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+tests/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+evaluation_logs/
+
+# Production tracking files
+mapped_queries.csv
+irrelevant_questions.csv
+
+# Lock files
+*.lock
+
+# ============================================================
+# AUTO-GENERATED BINARY FILES (never commit these)
+# ============================================================
+
+# PyTorch models
+*.pth
+
+# Pickle files
+*.pkl
+
+# Numpy arrays
+*.npy
+*.npz
+
+# ============================================================
+# MODEL & CACHE DIRECTORIES (auto-generated, large)
+# ============================================================
+
+# Downloaded/cached embedding models and generated classifier artifacts
+artifacts/
+
+# ============================================================
+# RUNTIME CACHE FILES
+# ============================================================
+
+# Manual/timestamped backup files (*.bak, *.bak_YYYYMMDD_HHMMSS)
+*.bak
+*.bak_*
+
+# ============================================================
+# TESTING & DEVELOPMENT TOOLS
+# ============================================================
+
+# Pytest cache
+.pytest_cache/
+
+# Coverage reports
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Type checker cache
+.mypy_cache/
+
+# ============================================================
+# PYTHON PACKAGING
+# ============================================================
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+*.whl
+
+# ============================================================
+# JUPYTER NOTEBOOKS
+# ============================================================
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# ============================================================
+# ENVIRONMENT & SECRETS
+# ============================================================
+
+# Environment files (API keys, secrets)
+.env
+.env.local
+.env.*.local
+
+# ============================================================
+# CLAUDE WORKSPACE
+# ============================================================
+
+# Claude workspace (personal settings)
+.claude/
+
+# Problem fix working directory (local only, not for commit)
+ProblemFix/
+
+# Local report and script directories (not for commit)
+report/
+report_poc/
+report_codex/
+report_dataset_cleaning/
+scripts/
+embedding_similarity_checking_scripts/
