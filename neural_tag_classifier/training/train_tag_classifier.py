@@ -33,28 +33,28 @@ ROOT_DIR = Path(__file__).resolve().parents[2]
 if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
-from e5.config import (
+from neural_tag_classifier.config import (
     CLASSIFIER_DIR,
     DEFAULT_EMBEDDING_MODEL,
     TRAIN_CSV,
     EmbeddingTextConfig,
     resolve_project_path,
 )
-from e5.featurizer.feature_filter import (
+from neural_tag_classifier.featurizer.feature_filter import (
     build_filtered_tag_patterns,
     compute_pattern_matrix,
     extract_ngrams_from_dataframe,
     fit_normalizer,
     transform as transform_patterns,
 )
-from e5.inference import UnifiedTagClassifier
-from e5.ops.dataset_validation import (
+from neural_tag_classifier.inference import UnifiedTagClassifier
+from neural_tag_classifier.ops.dataset_validation import (
     DatasetValidationError,
     normalize_question_tag_dataframe,
     validate_question_tag_csv,
 )
-from e5.text_processing import clean_text, normalized_text
-from e5.utils.model_cache import get_shared_embedding_model
+from neural_tag_classifier.text_processing import clean_text, normalized_text
+from neural_tag_classifier.utils.model_cache import get_shared_embedding_model
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
 logger = logging.getLogger(__name__)
@@ -460,7 +460,7 @@ def main():
         sort_keys=True,
     )
     fingerprint = compute_fingerprint(
-        [train_csv, ROOT_DIR / "e5" / "featurizer" / "feature_filter.py"],
+        [train_csv, ROOT_DIR / "neural_tag_classifier" / "featurizer" / "feature_filter.py"],
         cache_extra,
     )
 

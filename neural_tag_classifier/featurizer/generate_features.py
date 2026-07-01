@@ -5,8 +5,8 @@ from __future__ import annotations
 
 import argparse
 
-from e5.config import FEATURES_DIR, TRAIN_CSV, resolve_project_path
-from e5.featurizer.ngram_extractor import TagNgramExtractor
+from neural_tag_classifier.config import FEATURES_DIR, TRAIN_CSV, resolve_project_path
+from neural_tag_classifier.featurizer.ngram_extractor import TagNgramExtractor
 
 
 def parse_args():

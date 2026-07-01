@@ -8,7 +8,7 @@ from typing import List
 
 import pandas as pd
 
-from e5.ops.dataset_validation import normalize_question_tag_dataframe
+from neural_tag_classifier.ops.dataset_validation import normalize_question_tag_dataframe
 
 logger = logging.getLogger(__name__)
 _PUNCTUATION_PATTERN = re.compile(r"[^\w\s]", flags=re.UNICODE)

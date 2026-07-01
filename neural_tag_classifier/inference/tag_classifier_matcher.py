@@ -14,11 +14,11 @@ import torch
 import torch.nn.functional as F
 from sentence_transformers import SentenceTransformer
 
-from e5.config import CLASSIFIER_DIR, DEFAULT_EMBEDDING_MODEL, EmbeddingTextConfig, TagClassifierConfig
-from e5.featurizer.feature_filter import build_filtered_tag_patterns, compute_pattern_vector
-from e5.inference.unified_tag_classifier import UnifiedTagClassifier
-from e5.text_processing import clean_text, normalized_text
-from e5.utils.model_cache import get_shared_embedding_model
+from neural_tag_classifier.config import CLASSIFIER_DIR, DEFAULT_EMBEDDING_MODEL, EmbeddingTextConfig, TagClassifierConfig
+from neural_tag_classifier.featurizer.feature_filter import build_filtered_tag_patterns, compute_pattern_vector
+from neural_tag_classifier.inference.unified_tag_classifier import UnifiedTagClassifier
+from neural_tag_classifier.text_processing import clean_text, normalized_text
+from neural_tag_classifier.utils.model_cache import get_shared_embedding_model
 
 logger = logging.getLogger(__name__)
 

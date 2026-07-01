@@ -15,7 +15,7 @@ from urllib.request import urlopen
 
 import pandas as pd
 
-from e5.config import TRAIN_CSV, resolve_project_path
+from neural_tag_classifier.config import TRAIN_CSV, resolve_project_path
 
 TREC_TRAIN_URL = "https://cogcomp.seas.upenn.edu/Data/QA/QC/train_5500.label"
 

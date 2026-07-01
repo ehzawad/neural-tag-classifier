@@ -8,8 +8,8 @@ from datetime import datetime
 from pathlib import Path
 from typing import Dict, List
 
-from e5.ops.dataset_validation import DatasetValidationError, validate_question_tag_csv
-from e5.text_processing import clean_text, normalized_text
+from neural_tag_classifier.ops.dataset_validation import DatasetValidationError, validate_question_tag_csv
+from neural_tag_classifier.text_processing import clean_text, normalized_text
 
 NGRAM_TYPES = ("unigrams", "bigrams", "trigrams", "fourgrams", "fivegrams")
 NGRAM_N_BY_TYPE = {"unigrams": 1, "bigrams": 2, "trigrams": 3, "fourgrams": 4, "fivegrams": 5}

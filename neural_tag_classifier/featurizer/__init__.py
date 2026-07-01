@@ -1,5 +1,5 @@
 """Feature extraction utilities for the tag classifier."""
 
-from e5.config import FEATURES_DIR
+from neural_tag_classifier.config import FEATURES_DIR
 
 __all__ = ["FEATURES_DIR"]
